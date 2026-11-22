@@ -1,0 +1,36 @@
+<div class="card dashboard-card h-100">
+    <div class="card-body">
+
+        <h6 class="card-title mb-4">Volume do Sistema</h6>
+
+        <div class="volume-content d-flex align-items-center gap-3">
+
+            <i class="bi bi-volume-up volume-icon"></i>
+
+            <input type="range"
+                   class="form-range volume-range flex-grow-1"
+                   min="0"
+                   max="100"
+                   value="@Value"
+                   @oninput="HandleInput"
+                   aria-label="Volume do Windows" />
+
+            <strong>@Value%</strong>
+
+        </div>
+
+    </div>
+</div>
+
+@code {
+    [Parameter] public int Value { get; set; }
+    [Parameter] public EventCallback<int> ValueChanged { get; set; }
+
+    private Task HandleInput(ChangeEventArgs args)
+    {
+        if (!int.TryParse(args.Value?.ToString(), out var value))
+            return Task.CompletedTask;
+
+        return ValueChanged.InvokeAsync(Math.Clamp(value, 0, 100));
+    }
+}

@@ -1,0 +1,29 @@
+<section class="device-area h-100">
+
+    <div class="device-glow"></div>
+
+    <div class="stream-device">
+
+        <!-- TFT -->
+        <div class="device-screen">
+            <div class="screen-time">@Now.ToString("HH:mm")</div>
+            <div class="screen-date">@Now.DayOfWeek, @Now.Day/@Now.Month</div>
+        </div>
+
+        <!-- SEIS SWITCHES FÍSICOS -->
+        <div class="device-keys">
+            <div class="device-key key-active"><i class="bi bi-house-door-fill"></i></div>
+            <div class="device-key"><i class="bi bi-play-fill"></i></div>
+            <div class="device-key"><i class="bi bi-volume-up-fill"></i></div>
+            <div class="device-key key-active"><i class="bi bi-gear-fill"></i></div>
+            <div class="device-key"><i class="bi bi-music-note"></i></div>
+            <div class="device-key"><i class="bi bi-display"></i></div>
+        </div>
+
+    </div>
+
+</section>
+
+@code {
+    [Parameter] public DateTime Now { get; set; } = DateTime.Now;
+}

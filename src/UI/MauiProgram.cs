@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using StreamDeck.Services;
 
 namespace UI
 {
@@ -16,9 +17,13 @@ namespace UI
 
             builder.Services.AddMauiBlazorWebView();
 
+            builder.Services.AddSingleton<SystemMetricsService>();
+            builder.Services.AddSingleton<MediaService>();
+            builder.Services.AddSingleton<VolumeService>();
+
 #if DEBUG
-    		builder.Services.AddBlazorWebViewDeveloperTools();
-    		builder.Logging.AddDebug();
+            builder.Services.AddBlazorWebViewDeveloperTools();
+            builder.Logging.AddDebug();
 #endif
 
             return builder.Build();

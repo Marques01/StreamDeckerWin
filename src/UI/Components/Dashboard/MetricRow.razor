@@ -1,0 +1,52 @@
+@using System.Globalization
+
+<div class="metric-row d-flex align-items-center gap-2">
+    <i class="bi @Icon metric-icon"></i>
+    <span class="metric-name flex-grow-1">@Name</span>
+
+    @if (History is { Count: > 1 })
+    {
+        <svg class="sparkline" viewBox="0 0 100 30">
+            <polyline points="@HistoryPoints" style="stroke:@Color" />
+        </svg>
+    }
+
+    <div class="radial-indicator">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+            <circle class="radial-track" cx="20" cy="20" r="16" />
+            <circle class="radial-progress"
+                    cx="20" cy="20" r="16"
+                    stroke-dasharray="100.53 100.53"
+                    style="stroke:@Color;stroke-dashoffset:@DashOffset"
+                    transform="rotate(-90 20 20)" />
+        </svg>
+
+        <span class="radial-value">@Value%</span>
+    </div>
+</div>
+
+@code {
+    private const double Circumference = 100.53;
+
+    [Parameter, EditorRequired] public string Icon { get; set; } = "";
+    [Parameter, EditorRequired] public string Name { get; set; } = "";
+    [Parameter] public string Color { get; set; } = "#9b65ff";
+    [Parameter] public int Value { get; set; }
+
+    /// <summary>Opcional. Sem histórico, mostra só o indicador circular.</summary>
+    [Parameter] public IReadOnlyList<int>? History { get; set; }
+
+    private string DashOffset =>
+        (Circumference * (1.0 - Math.Clamp(Value, 0, 100) / 100.0))
+            .ToString(CultureInfo.InvariantCulture);
+
+    private string HistoryPoints => History is null
+        ? ""
+        : string.Join(" ", History.Select((value, index) =>
+        {
+            var x = index * 100.0 / (History.Count - 1);
+            var y = 27 - (value / 100.0 * 24);
+
+            return $"{x.ToString(CultureInfo.InvariantCulture)},{y.ToString(CultureInfo.InvariantCulture)}";
+        }));
+}

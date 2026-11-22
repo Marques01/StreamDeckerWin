@@ -1,0 +1,16 @@
+@namespace UI.Components.Layout
+
+<div class="app-shell">
+    <Sidebar />
+    <main class="main-content flex-grow-1">
+        <WaveBackground />
+        <div class="app-main-content">
+            @Body
+        </div>
+    </main>
+</div>
+
+@code {
+    [Parameter, EditorRequired]
+    public RenderFragment? Body { get; set; }
+}
