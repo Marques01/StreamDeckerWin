@@ -1,49 +1,53 @@
-using System.Runtime.InteropServices;
 using NAudio.CoreAudioApi;
+using System;
+using System.Runtime.InteropServices;
 using UI.Services.Interfaces;
 
-namespace StreamDeck.Services;
-
-/// <summary>Controla o volume mestre do Windows.</summary>
-public sealed class VolumeService : IVolumeService
+namespace UI.Services
 {
-    private MMDeviceEnumerator? enumerator;
-    private MMDevice? device;
-
-    public int Percent { get; private set; }
-
-    public VolumeService()
+    /// <summary>Controla o volume mestre do Windows.</summary>
+    public sealed class VolumeService : IVolumeService
     {
-        if (!OperatingSystem.IsWindows())
-            return;
+        private MMDeviceEnumerator? enumerator;
+        private MMDevice? device;
 
-        try
+        public int Percent { get; private set; }
+
+        public VolumeService()
         {
-            enumerator = new MMDeviceEnumerator();
-            device = enumerator.GetDefaultAudioEndpoint(DataFlow.Render, Role.Multimedia);
+            if (!OperatingSystem.IsWindows())
+                return;
 
-            Percent = Math.Clamp(
-                (int)Math.Round(device.AudioEndpointVolume.MasterVolumeLevelScalar * 100),
-                0,
-                100);
+            try
+            {
+                enumerator = new MMDeviceEnumerator();
+                device = enumerator.GetDefaultAudioEndpoint(DataFlow.Render, Role.Multimedia);
+
+                Percent = Math.Clamp(
+                    (int)Math.Round(device.AudioEndpointVolume.MasterVolumeLevelScalar * 100),
+                    0,
+                    100);
+            }
+            catch (COMException)
+            {
+                Percent = 0;
+            }
         }
-        catch (COMException)
+
+        public void SetVolume(int percent)
         {
-            Percent = 0;
+            Percent = Math.Clamp(percent, 0, 100);
+
+            if (device is not null)
+                device.AudioEndpointVolume.MasterVolumeLevelScalar = Percent / 100f;
+        }
+
+        public void Dispose()
+        {
+            device?.Dispose();
+            enumerator?.Dispose();
         }
     }
 
-    public void SetVolume(int percent)
-    {
-        Percent = Math.Clamp(percent, 0, 100);
-
-        if (device is not null)
-            device.AudioEndpointVolume.MasterVolumeLevelScalar = Percent / 100f;
-    }
-
-    public void Dispose()
-    {
-        device?.Dispose();
-        enumerator?.Dispose();
-    }
 }
+

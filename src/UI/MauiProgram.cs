@@ -1,5 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
-using StreamDeck.Services;
+using UI.Services;
 
 namespace UI
 {
