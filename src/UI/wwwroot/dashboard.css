@@ -249,6 +249,14 @@
     box-shadow: 0 0 12px #18d98788;
 }
 
+.status-dot-desconected {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #d91818;
+    box-shadow: 0 0 12px #d9181888;
+}
+
 
 /* =====================================================
    06. CARDS DO DASHBOARD
@@ -352,9 +360,8 @@
     transition: stroke-dashoffset .35s ease;
 }
 
-
 /* =====================================================
-   08. REPRESENTAÇÃO VISUAL DO STREAM DECK
+   08. REPRESENTAÇÃO VISUAL DO PRODUCTIVITY HUB
 ===================================================== */
 
 .device-area {
@@ -368,81 +375,101 @@
 
 .device-glow {
     position: absolute;
-    width: 300px;
-    height: 250px;
+    width: 380px;
+    height: 260px;
     background: #642bff;
     filter: blur(100px);
     opacity: .19;
 }
 
+/* Carcaça impressa em 3D */
+
 .stream-device {
     position: relative;
     z-index: 1;
-    width: 275px;
-    padding: 13px;
-    border-radius: 22px;
-    background: linear-gradient(145deg, #363744, #111218 60%);
-    border: 2px solid #484654;
-    box-shadow: 0 20px 35px #0009, inset 0 1px 3px #ffffff33;
+    width: 380px;
+    max-width: 95%;
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient( 145deg, #34343b, #202025 60%, #17171c );
+    border: 2px solid #414148;
+    box-shadow: 0 9px 0 #0d0d12, 0 22px 35px #0008, inset 0 1px 2px #ffffff20;
 }
 
+/* Display TFT */
+
 .device-screen {
-    height: 105px;
+    width: 100%;
+    aspect-ratio: 3 / 2;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #080b17, #131c32);
-    border: 5px solid #08090e;
-    border-radius: 10px;
+    background: linear-gradient( 135deg, #080b17, #21163e );
+    border: 6px solid #08090e;
+    border-radius: 5px;
     box-shadow: inset 0 0 15px #000;
 }
 
 .screen-time {
-    font-size: 37px;
+    font-size: 46px;
     font-weight: 500;
     letter-spacing: -2px;
+    color: #fff;
 }
 
 .screen-date {
-    font-size: 10px;
+    font-size: 12px;
     color: #c6c9d7;
+    text-transform: capitalize;
 }
 
-.screen-stats {
-    display: flex;
-    gap: 9px;
-    margin-top: 9px;
-    font-size: 8px;
-    color: #d4d8e5;
-}
+/* Disposição dos botões */
 
 .device-keys {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 9px;
-    padding: 12px 5px 3px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    padding: 17px 4px 5px;
 }
+
+/* Keycaps físicas */
 
 .device-key {
     aspect-ratio: 1;
     display: grid;
     place-items: center;
-    border-radius: 9px;
-    background: linear-gradient(145deg, #282a37, #090a10);
-    border: 1px solid #444653;
-    box-shadow: 0 4px 0 #050509, 0 5px 8px #0009;
-    font-size: 27px;
-    color: #f0efff;
-    text-shadow: 0 0 7px #ffffff66;
+    border-radius: 5px;
+    background: linear-gradient( 145deg, #35353d, #222228 );
+    border: 1px solid #48484f;
+    box-shadow: 0 5px 0 #101014, 0 7px 8px #0007, inset 0 1px 1px #ffffff15;
+    font-size: 25px;
+    color: #e4e4ec;
+    transition: all .1s ease;
 }
 
-    .device-key.key-active {
-        color: #58a9ff;
-        text-shadow: 0 0 12px #328bff;
+    .device-key:active {
+        transform: translateY(4px);
+        box-shadow: 0 1px 0 #101014;
     }
 
+/* Cores dos ícones */
 
+.key-youtube {
+    color: #ff4545;
+}
+
+.key-steam {
+    color: #66b5ed;
+}
+
+.key-visualstudio {
+    color: #a578e8;
+}
+
+.device-key.key-active {
+    color: #58a9ff;
+}
 /* =====================================================
    09. CONTROLES DE MÚSICA
 ===================================================== */

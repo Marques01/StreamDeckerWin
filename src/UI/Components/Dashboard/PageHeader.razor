@@ -6,11 +6,11 @@
     </div>
 
     <div class="connection-status d-flex align-items-center gap-2">
-        <span class="status-dot"></span>
+        <span class="@(IsConnected ? "status-dot-connected" : "status-dot-desconected")"></span>
 
         <div>
-            <strong>Conectado</strong>
-            <small>@Port • @BaudRate</small>
+            <strong>@(IsConnected ? "Conectado" : "Desconectado")</strong>
+            <small>@Port @(BaudRate != 0 ? BaudRate : "")</small>
         </div>
     </div>
 
@@ -18,6 +18,9 @@
 
 @code {
     [Parameter] public string UserName { get; set; } = "";
-    [Parameter] public string Port { get; set; } = "COM3";
-    [Parameter] public int BaudRate { get; set; } = 115200;
+    [Parameter] public string Port { get; set; } = string.Empty;
+    [Parameter] public int BaudRate { get; set; }
+
+    [Parameter]
+    public bool IsConnected { get; set; }
 }

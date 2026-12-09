@@ -4,20 +4,68 @@
 
     <div class="stream-device">
 
-        <!-- TFT -->
+        <!-- TFT 4 polegadas -->
         <div class="device-screen">
-            <div class="screen-time">@Now.ToString("HH:mm")</div>
-            <div class="screen-date">@Now.DayOfWeek, @Now.Day/@Now.Month</div>
+
+            <div class="screen-time">
+                @Now.ToString("HH:mm")
+            </div>
+
+            <div class="screen-date">
+                @Now.ToString("dddd, dd/MM",
+                    new System.Globalization.CultureInfo("pt-BR"))
+            </div>
+
         </div>
 
-        <!-- SEIS SWITCHES FÍSICOS -->
+        <!-- Cinco botões físicos -->
         <div class="device-keys">
-            <div class="device-key key-active"><i class="bi bi-house-door-fill"></i></div>
-            <div class="device-key"><i class="bi bi-play-fill"></i></div>
-            <div class="device-key"><i class="bi bi-volume-up-fill"></i></div>
-            <div class="device-key key-active"><i class="bi bi-gear-fill"></i></div>
-            <div class="device-key"><i class="bi bi-music-note"></i></div>
-            <div class="device-key"><i class="bi bi-display"></i></div>
+
+            <div class="device-key key-youtube"
+                 data-bs-toggle="modal"
+                 data-bs-target="#deviceKeyModal"
+                 @onclick='() => SelectButton("B14")'>
+
+                <i class="bi bi-youtube"></i>
+
+            </div>
+
+            <div class="device-key key-steam"
+                 data-bs-toggle="modal"
+                 data-bs-target="#deviceKeyModal"
+                 @onclick='() => SelectButton("B27")'>
+
+                <i class="bi bi-steam"></i>
+
+            </div>
+
+            <div class="device-key key-visualstudio"
+                 data-bs-toggle="modal"
+                 data-bs-target="#deviceKeyModal"
+                 @onclick='() => SelectButton("KEY3")'>
+
+                <i class="bi bi-code-slash"></i>
+
+            </div>
+
+            <div class="device-key"
+                 data-bs-toggle="modal"
+                 data-bs-target="#deviceKeyModal"
+                 @onclick='() => SelectButton("KEY4")'>
+
+                <i class="bi bi-terminal"></i>
+
+            </div>
+
+            <div class="device-key"
+                 data-bs-toggle="modal"
+                 data-bs-target="#deviceKeyModal"
+                 @onclick='() => SelectButton("KEY5")'>
+
+                <i class="bi bi-volume-up-fill"></i>
+
+            </div>
+
         </div>
 
     </div>
@@ -25,5 +73,15 @@
 </section>
 
 @code {
-    [Parameter] public DateTime Now { get; set; } = DateTime.Now;
+
+    [Parameter]
+    public DateTime Now { get; set; } = DateTime.Now;
+
+    [Parameter]
+    public EventCallback<string> OnButtonSelected { get; set; }
+
+    private async Task SelectButton(string buttonIdentifier)
+    {
+        await OnButtonSelected.InvokeAsync(buttonIdentifier);
+    }
 }

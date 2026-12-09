@@ -1,0 +1,436 @@
+﻿@using UI.Models
+
+<div class="modal fade" id="deviceKeyModal" tabindex="-1" aria-labelledby="deviceKeyModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+
+        <div class="modal-content shortcut-modal">
+
+            <!-- Cabeçalho -->
+            <div class="modal-header">
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <div class="shortcut-preview"
+                         style="color: @SelectedColor">
+                        <i class="bi @SelectedIcon"></i>
+                    </div>
+
+                    <div>
+                        <h5 class="modal-title" id="deviceKeyModalLabel">
+                            Configurar botão
+                        </h5>
+
+                        <small class="shortcut-muted">
+                            Personalize o atalho @ButtonIdentifier
+                        </small>
+                    </div>
+
+                </div>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Fechar">
+                </button>
+
+            </div>
+
+            <!-- Conteúdo -->
+            <div class="modal-body">
+
+                <label class="shortcut-label">
+                    Tipo de ação
+                </label>
+
+                <div class="shortcut-types">
+
+                    @foreach (var type in Enum.GetValues<ShortcutType>())
+                    {
+                        <button type="button"
+                                class="shortcut-type @(SelectedType == type ? "selected" : "")"
+                                @onclick="() => ChangeType(type)">
+
+                            <i class="bi @GetTypeIcon(type)"></i>
+                            <span>@GetTypeName(type)</span>
+
+                        </button>
+                    }
+
+                </div>
+
+                <!-- Pesquisa -->
+                <label class="shortcut-label mt-4">
+                    Atalhos disponíveis
+                </label>
+
+                <div class="shortcut-search">
+
+                    <i class="bi bi-search"></i>
+
+                    <input type="text"
+                           placeholder="Pesquisar atalho..."
+                           @bind="Search"
+                           @bind:event="oninput" />
+
+                </div>
+
+                <!-- Lista de aplicativos -->
+                <div class="shortcut-apps">
+
+                    @foreach (var app in FilteredApplications)
+                    {
+                        <button type="button"
+                                class="shortcut-app @(SelectedApp == app.Name ? "selected" : "")"
+                                @onclick="() => SelectApplication(app)">
+
+                            <i class="bi @app.Icon"
+                               style="color: @app.Color">
+                            </i>
+
+                            <span>@app.Name</span>
+
+                            @if (SelectedApp == app.Name)
+                            {
+                                <span class="shortcut-check">
+                                    <i class="bi bi-check-circle-fill"></i>
+                                </span>
+                            }
+
+                        </button>
+                    }
+
+                </div>
+
+                @if (!FilteredApplications.Any())
+                {
+                    <div class="shortcut-muted text-center py-3">
+                        Nenhum atalho encontrado.
+                    </div>
+                }
+
+                <!-- Nome do atalho -->
+                <div class="mt-4">
+
+                    <label class="shortcut-label">
+                        Nome do atalho
+                    </label>
+
+                    <input type="text"
+                           class="shortcut-input"
+                           placeholder="Ex.: Visual Studio"
+                           @bind="SelectedName"
+                           @bind:event="oninput" />
+
+                </div>
+
+                <!-- Destino do atalho -->
+                <div class="mt-3">
+
+                    <label class="shortcut-label">
+                        @GetValueLabel()
+                    </label>
+
+                    <input type="text"
+                           class="shortcut-input"
+                           placeholder="Informe o destino do atalho"
+                           @bind="SelectedValue"
+                           @bind:event="oninput" />
+
+                </div>
+
+                <!-- Informação -->
+                <div class="shortcut-info mt-3">
+
+                    <i class="bi bi-info-circle"></i>
+
+                    <span>
+                        A ação será executada ao pressionar
+                        o botão físico do Productivity Hub.
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- Rodapé -->
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="shortcut-cancel"
+                        data-bs-dismiss="modal">
+                    Cancelar
+                </button>
+
+                <button type="button"
+                        class="shortcut-save"
+                        disabled="@(!CanSave)"
+                        data-bs-dismiss="modal"
+                        @onclick="SaveAsync">
+
+                    <i class="bi bi-floppy me-2"></i>
+                    Salvar atalho
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@code {
+
+    [Parameter]
+    public EventCallback<DeviceShortcutModel> OnSave { get; set; }
+
+    private string ButtonIdentifier = string.Empty;
+    private string Search = string.Empty;
+    private string SelectedApp = string.Empty;
+    private string SelectedName = string.Empty;
+    private string SelectedValue = string.Empty;
+    private string SelectedIcon = "bi-grid";
+    private string SelectedColor = "#ffffff";
+
+    private ShortcutType SelectedType = ShortcutType.Application;
+
+    private bool CanSave =>
+        !string.IsNullOrWhiteSpace(ButtonIdentifier) &&
+        !string.IsNullOrWhiteSpace(SelectedName) &&
+        !string.IsNullOrWhiteSpace(SelectedValue);
+
+    private readonly List<DeviceShortcutModel> Applications = new()
+    {
+        new()
+        {
+            Name = "Visual Studio",
+            Icon = "bi-code-slash",
+            Color = "#a578e8",
+            Type = ShortcutType.Application,
+            Value = "devenv.exe"
+        },
+        new()
+        {
+            Name = "Steam",
+            Icon = "bi-steam",
+            Color = "#66b5ed",
+            Type = ShortcutType.Application,
+            Value = "steam://open/main"
+        },
+        new()
+        {
+            Name = "Outlook",
+            Icon = "bi-envelope-fill",
+            Color = "#489cff",
+            Type = ShortcutType.Application,
+            Value = "outlook.exe"
+        },
+        new()
+        {
+            Name = "Docker",
+            Icon = "bi-box-seam",
+            Color = "#2496ed",
+            Type = ShortcutType.Application,
+            Value = "Docker Desktop.exe"
+        },
+        new()
+        {
+            Name = "Calculadora",
+            Icon = "bi-calculator",
+            Color = "#8cc9b8",
+            Type = ShortcutType.Application,
+            Value = "calc.exe"
+        },
+        new()
+        {
+            Name = "Bloco de notas",
+            Icon = "bi-journal-text",
+            Color = "#80b9ff",
+            Type = ShortcutType.Application,
+            Value = "notepad.exe"
+        },
+        new()
+        {
+            Name = "YouTube",
+            Icon = "bi-youtube",
+            Color = "#ff4545",
+            Type = ShortcutType.Website,
+            Value = "https://www.youtube.com"
+        },
+        new()
+        {
+            Name = "GitHub",
+            Icon = "bi-github",
+            Color = "#ffffff",
+            Type = ShortcutType.Website,
+            Value = "https://github.com"
+        },
+        new()
+        {
+            Name = "Google",
+            Icon = "bi-google",
+            Color = "#80b9ff",
+            Type = ShortcutType.Website,
+            Value = "https://google.com"
+        },
+        new()
+        {
+            Name = "Terminal",
+            Icon = "bi-terminal",
+            Color = "#ffffff",
+            Type = ShortcutType.Command,
+            Value = "wt.exe"
+        },
+        new()
+        {
+            Name = "PowerShell",
+            Icon = "bi-terminal-fill",
+            Color = "#489cff",
+            Type = ShortcutType.Command,
+            Value = "powershell.exe"
+        },
+        new()
+        {
+            Name = "CMD",
+            Icon = "bi-terminal",
+            Color = "#ffffff",
+            Type = ShortcutType.Command,
+            Value = "cmd.exe"
+        },
+        new()
+        {
+            Name = "Aumentar volume",
+            Icon = "bi-volume-up-fill",
+            Color = "#ffffff",
+            Type = ShortcutType.System,
+            Value = "VolumeUp"
+        },
+        new()
+        {
+            Name = "Diminuir volume",
+            Icon = "bi-volume-down-fill",
+            Color = "#ffffff",
+            Type = ShortcutType.System,
+            Value = "VolumeDown"
+        },
+        new()
+        {
+            Name = "Play / Pause",
+            Icon = "bi-play-fill",
+            Color = "#a578e8",
+            Type = ShortcutType.System,
+            Value = "PlayPause"
+        },
+        new()
+        {
+            Name = "Silenciar",
+            Icon = "bi-volume-mute-fill",
+            Color = "#ff7575",
+            Type = ShortcutType.System,
+            Value = "Mute"
+        }
+    };
+
+    private IEnumerable<DeviceShortcutModel> FilteredApplications =>
+        Applications.Where(app =>
+            app.Type == SelectedType &&
+            app.Name.Contains(
+                Search,
+                StringComparison.OrdinalIgnoreCase));
+
+
+    public void LoadShortcut(DeviceShortcutModel shortcut)
+    {
+        ButtonIdentifier = shortcut.ButtonIdentifier;
+
+        SelectedApp = shortcut.Name;
+        SelectedName = shortcut.Name;
+        SelectedValue = shortcut.Value;
+        SelectedIcon = shortcut.Icon;
+        SelectedColor = shortcut.Color;
+        SelectedType = shortcut.Type;
+
+        Search = string.Empty;
+
+        StateHasChanged();
+    }
+
+
+    private void SelectApplication(DeviceShortcutModel app)
+    {
+        SelectedApp = app.Name;
+        SelectedName = app.Name;
+        SelectedIcon = app.Icon;
+        SelectedColor = app.Color;
+        SelectedType = app.Type;
+        SelectedValue = app.Value;
+    }
+
+
+    private void ChangeType(ShortcutType type)
+    {
+        if (SelectedType == type)
+            return;
+
+        SelectedType = type;
+
+        SelectedApp = string.Empty;
+        SelectedName = string.Empty;
+        SelectedValue = string.Empty;
+        SelectedIcon = GetTypeIcon(type);
+        SelectedColor = "#a578e8";
+
+        Search = string.Empty;
+    }
+
+
+    private async Task SaveAsync()
+    {
+        if (!CanSave)
+            return;
+
+        var shortcut = new DeviceShortcutModel
+        {
+            ButtonIdentifier = ButtonIdentifier,
+            Name = SelectedName.Trim(),
+            Icon = SelectedIcon,
+            Color = SelectedColor,
+            Type = SelectedType,
+            Value = SelectedValue.Trim()
+        };
+
+        await OnSave.InvokeAsync(shortcut);
+    }
+
+
+    private string GetValueLabel() => SelectedType switch
+    {
+        ShortcutType.Application => "Caminho do executável",
+        ShortcutType.Website => "Endereço URL",
+        ShortcutType.Command => "Comando",
+        ShortcutType.System => "Ação do sistema",
+        _ => "Destino"
+    };
+
+
+    private string GetTypeIcon(ShortcutType type) => type switch
+    {
+        ShortcutType.Application => "bi-window",
+        ShortcutType.Website => "bi-globe",
+        ShortcutType.Command => "bi-terminal",
+        ShortcutType.System => "bi-gear",
+        _ => "bi-grid"
+    };
+
+
+    private string GetTypeName(ShortcutType type) => type switch
+    {
+        ShortcutType.Application => "Aplicativo",
+        ShortcutType.Website => "Website",
+        ShortcutType.Command => "Comando",
+        ShortcutType.System => "Sistema",
+        _ => type.ToString()
+    };
+}

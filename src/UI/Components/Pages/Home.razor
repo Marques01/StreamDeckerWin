@@ -1,4 +1,5 @@
 ﻿@page "/"
+@using UI.Models
 @using UI.Services
 @inject SystemMetricsService Metrics
 @inject MediaService Media
@@ -9,12 +10,12 @@
     <main class="main-content flex-grow-1">
         <div class="wave-decoration"></div>
 
-        <PageHeader UserName="Cleiton" Port="COM3" BaudRate="115200" />
+        <PageHeader UserName="Cleiton" IsConnected="@_isConnected" Port="@_deviceComPort" BaudRate="_baundRate" />
 
         <!-- DASHBOARD SUPERIOR -->
         <div class="row g-3 mb-3">
             <div class="col-12 col-lg-7">
-                <StreamDeckPreview Now="now" />
+                <StreamDeckPreview Now="now" OnButtonSelected="ConfigureButton" />
             </div>
 
             <div class="col-12 col-lg-5">
@@ -40,11 +41,46 @@
                 </div>
             </div>
         </div>
+
+@* 
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#deviceKeyModal" @onclick="TestModal">
+
+            Configurar atalho
+
+        </button> *@
+
     </main>
+    <DeviceKeyModal @ref="_modal" />
 
 </div>
 
 @code {
 
+    private DeviceKeyModal? _modal;
 
+    private void TestModal()
+    {
+        _modal?.LoadShortcut(new DeviceShortcutModel
+        {
+            ButtonIdentifier = "B14",
+            Name = "Visual Studio",
+            Icon = "bi-code-slash",
+            Color = "#a578e8",
+            Type = ShortcutType.Application,
+            Value = "devenv.exe"
+        });
+    }
+
+    private void ConfigureButton(string buttonIdentifier)
+    {
+        _modal?.LoadShortcut(new DeviceShortcutModel
+        {
+            ButtonIdentifier = buttonIdentifier,
+            Name = string.Empty,
+            Icon = "bi-grid",
+            Color = "#a578e8",
+            Type = ShortcutType.Application,
+            Value = string.Empty
+        });
+    }
 }
