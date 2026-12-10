@@ -13,6 +13,8 @@
         public ShortcutType Type { get; set; }
 
         public string Value { get; set; } = string.Empty;
+
+        public string Category { get; set; } = string.Empty;
     }
 
     public enum ShortcutType

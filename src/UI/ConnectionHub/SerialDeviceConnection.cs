@@ -18,7 +18,21 @@ public sealed class SerialDeviceConnection : IDeviceConnection
 
     public event EventHandler<string>? MessageReceived;
 
-
+    public bool IsConnected
+    {
+        get
+        {
+            try
+            {
+                return _serial.IsOpen &&
+                    SerialPort.GetPortNames().Contains(_serial.PortName, StringComparer.OrdinalIgnoreCase);
+            }
+            catch
+            {
+                return false;
+            }
+        }
+    }
 
     public SerialDeviceConnection(SerialPort serial)
     {

@@ -4,6 +4,8 @@ namespace UI.ConnectionHub.Interfaces;
 
 public interface IDeviceConnection : IDisposable
 {
+    bool IsConnected { get; } 
+
     string PortName { get; }
 
     int BaudRate { get; }

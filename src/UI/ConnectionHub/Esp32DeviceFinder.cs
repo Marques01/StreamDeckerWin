@@ -49,7 +49,7 @@ public sealed class Esp32DeviceFinder : IDeviceFinder
                 if (deviceFound)
                     return serialDeviceConnection;
 
-                Console.WriteLine($"Nenhum Stream Deck identificado em {portName}.");
+                Console.WriteLine($"Nenhum ACM Hub identificado em {portName}.");
             }
             catch (Exception ex)
             {

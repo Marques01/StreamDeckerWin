@@ -1,0 +1,2730 @@
+[
+  {
+    "Name": "DataGrip",
+    "Icon": "bi-database-gear",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "datagrip64.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "DBeaver",
+    "Icon": "bi-database",
+    "Color": "#f0b35a",
+    "Type": "Application",
+    "Value": "dbeaver.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "HeidiSQL",
+    "Icon": "bi-database-check",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "heidisql.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "MongoDB Compass",
+    "Icon": "bi-database",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "MongoDBCompass.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "MySQL Workbench",
+    "Icon": "bi-database",
+    "Color": "#489cff",
+    "Type": "Application",
+    "Value": "MySQLWorkbench.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "pgAdmin",
+    "Icon": "bi-database",
+    "Color": "#489cff",
+    "Type": "Application",
+    "Value": "pgAdmin4.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "Redis Insight",
+    "Icon": "bi-database-fill",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Redis Insight.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "SQL Server Management Studio",
+    "Icon": "bi-database",
+    "Color": "#ff7575",
+    "Type": "Application",
+    "Value": "Ssms.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "SQLite Browser",
+    "Icon": "bi-database-down",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "DB Browser for SQLite.exe",
+    "Category": "Banco de dados"
+  },
+  {
+    "Name": "Android Studio",
+    "Icon": "bi-android2",
+    "Color": "#8cc9b8",
+    "Type": "Application",
+    "Value": "studio64.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Arduino IDE",
+    "Icon": "bi-cpu",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Arduino IDE.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Docker Desktop",
+    "Icon": "bi-box-seam",
+    "Color": "#2496ed",
+    "Type": "Application",
+    "Value": "Docker Desktop.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Eclipse",
+    "Icon": "bi-circle-half",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "eclipse.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Fiddler",
+    "Icon": "bi-activity",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Fiddler.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "FileZilla",
+    "Icon": "bi-cloud-arrow-up",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "filezilla.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Git Bash",
+    "Icon": "bi-git",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "git-bash.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "GitHub Desktop",
+    "Icon": "bi-github",
+    "Color": "#ffffff",
+    "Type": "Application",
+    "Value": "GitHubDesktop.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Godot",
+    "Icon": "bi-controller",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "godot.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "IntelliJ IDEA",
+    "Icon": "bi-filetype-java",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "idea64.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Notepad++",
+    "Icon": "bi-file-earmark-code",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "notepad++.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Postman",
+    "Icon": "bi-send",
+    "Color": "#ff6c37",
+    "Type": "Application",
+    "Value": "Postman.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "PuTTY",
+    "Icon": "bi-terminal",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "putty.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "PyCharm",
+    "Icon": "bi-filetype-py",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "pycharm64.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Rider",
+    "Icon": "bi-braces",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "rider64.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Sublime Text",
+    "Icon": "bi-code-square",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "sublime_text.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Unity Hub",
+    "Icon": "bi-box",
+    "Color": "#ffffff",
+    "Type": "Application",
+    "Value": "Unity Hub.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Unreal Engine",
+    "Icon": "bi-box",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "UnrealEditor.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Visual Studio",
+    "Icon": "bi-code-slash",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "devenv.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Visual Studio Code",
+    "Icon": "bi-code-square",
+    "Color": "#2496ed",
+    "Type": "Application",
+    "Value": "code.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "WebStorm",
+    "Icon": "bi-filetype-js",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "webstorm64.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "WinMerge",
+    "Icon": "bi-file-earmark-diff",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "WinMergeU.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "WinSCP",
+    "Icon": "bi-folder-symlink",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "WinSCP.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Wireshark",
+    "Icon": "bi-broadcast",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Wireshark.exe",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Audacity",
+    "Icon": "bi-soundwave",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Audacity.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "AutoCAD",
+    "Icon": "bi-compass",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "acad.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Blender",
+    "Icon": "bi-box-fill",
+    "Color": "#f5792a",
+    "Type": "Application",
+    "Value": "blender.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Creality Print",
+    "Icon": "bi-printer-fill",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "CrealityPrint.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Cura",
+    "Icon": "bi-box-seam",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "UltiMaker-Cura.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "DaVinci Resolve",
+    "Icon": "bi-camera-reels",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Resolve.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "FreeCAD",
+    "Icon": "bi-rulers",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "FreeCAD.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Fusion",
+    "Icon": "bi-bounding-box",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Fusion360.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "GIMP",
+    "Icon": "bi-brush",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "gimp.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Illustrator",
+    "Icon": "bi-vector-pen",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Illustrator.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Inkscape",
+    "Icon": "bi-bezier2",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "inkscape.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Krita",
+    "Icon": "bi-paint-bucket",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "krita.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "LightBurn",
+    "Icon": "bi-lightbulb",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "LightBurn.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "OrcaSlicer",
+    "Icon": "bi-layers",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "orca-slicer.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Photoshop",
+    "Icon": "bi-image",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Photoshop.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "PrusaSlicer",
+    "Icon": "bi-stack",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "prusa-slicer.exe",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Battle.net",
+    "Icon": "bi-controller",
+    "Color": "#489cff",
+    "Type": "Application",
+    "Value": "Battle.net.exe",
+    "Category": "Games"
+  },
+  {
+    "Name": "EA app",
+    "Icon": "bi-controller",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "EADesktop.exe",
+    "Category": "Games"
+  },
+  {
+    "Name": "Epic Games",
+    "Icon": "bi-controller",
+    "Color": "#ffffff",
+    "Type": "Application",
+    "Value": "com.epicgames.launcher:",
+    "Category": "Games"
+  },
+  {
+    "Name": "GOG Galaxy",
+    "Icon": "bi-stars",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "GalaxyClient.exe",
+    "Category": "Games"
+  },
+  {
+    "Name": "Minecraft Launcher",
+    "Icon": "bi-box",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "minecraft:",
+    "Category": "Games"
+  },
+  {
+    "Name": "Riot Client",
+    "Icon": "bi-trophy",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "RiotClientServices.exe",
+    "Category": "Games"
+  },
+  {
+    "Name": "Steam",
+    "Icon": "bi-steam",
+    "Color": "#66b5ed",
+    "Type": "Application",
+    "Value": "steam://open/main",
+    "Category": "Games"
+  },
+  {
+    "Name": "Steam Amigos",
+    "Icon": "bi-people",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "steam://open/friends",
+    "Category": "Games"
+  },
+  {
+    "Name": "Steam Biblioteca",
+    "Icon": "bi-collection",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "steam://open/games",
+    "Category": "Games"
+  },
+  {
+    "Name": "Steam Loja",
+    "Icon": "bi-shop",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "steam://store",
+    "Category": "Games"
+  },
+  {
+    "Name": "Ubisoft Connect",
+    "Icon": "bi-joystick",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "upc.exe",
+    "Category": "Games"
+  },
+  {
+    "Name": "Xbox",
+    "Icon": "bi-xbox",
+    "Color": "#107c10",
+    "Type": "Application",
+    "Value": "ms-xbox:",
+    "Category": "Games"
+  },
+  {
+    "Name": "OBS Studio",
+    "Icon": "bi-record-circle",
+    "Color": "#ffffff",
+    "Type": "Application",
+    "Value": "obs64.exe",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Spotify",
+    "Icon": "bi-spotify",
+    "Color": "#1db954",
+    "Type": "Application",
+    "Value": "spotify:",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "VLC",
+    "Icon": "bi-play-circle",
+    "Color": "#ff9c42",
+    "Type": "Application",
+    "Value": "vlc.exe",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "7-Zip",
+    "Icon": "bi-file-zip",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "7zFM.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Adobe Acrobat",
+    "Icon": "bi-filetype-pdf",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Acrobat.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Bloco de notas",
+    "Icon": "bi-journal-text",
+    "Color": "#80b9ff",
+    "Type": "Application",
+    "Value": "notepad.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Brave",
+    "Icon": "bi-shield",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "brave.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Calculadora",
+    "Icon": "bi-calculator",
+    "Color": "#8cc9b8",
+    "Type": "Application",
+    "Value": "calc.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Everything",
+    "Icon": "bi-search",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Everything.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Excel",
+    "Icon": "bi-file-earmark-excel",
+    "Color": "#21a366",
+    "Type": "Application",
+    "Value": "excel.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Firefox",
+    "Icon": "bi-browser-firefox",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "firefox.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Chrome",
+    "Icon": "bi-browser-chrome",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "chrome.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "LibreOffice",
+    "Icon": "bi-file-earmark-richtext",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "soffice.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Microsoft Edge",
+    "Icon": "bi-browser-edge",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "msedge.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Microsoft To Do",
+    "Icon": "bi-check2-square",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-todo:",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Obsidian",
+    "Icon": "bi-journal-bookmark",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "Obsidian.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "OneNote",
+    "Icon": "bi-journal",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "onenote.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Outlook",
+    "Icon": "bi-envelope-fill",
+    "Color": "#489cff",
+    "Type": "Application",
+    "Value": "outlook.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "PowerPoint",
+    "Icon": "bi-file-earmark-ppt",
+    "Color": "#f26b38",
+    "Type": "Application",
+    "Value": "powerpnt.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "SumatraPDF",
+    "Icon": "bi-book",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "SumatraPDF.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Thunderbird",
+    "Icon": "bi-envelope-at",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "thunderbird.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "WinRAR",
+    "Icon": "bi-archive",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "WinRAR.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Word",
+    "Icon": "bi-file-earmark-word",
+    "Color": "#4285f4",
+    "Type": "Application",
+    "Value": "winword.exe",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Acessibilidade",
+    "Icon": "bi-universal-access",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:easeofaccess",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Agendador de tarefas",
+    "Icon": "bi-calendar-check",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "taskschd.msc",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Aplicativos instalados",
+    "Icon": "bi-grid-3x3-gap",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:appsfeatures",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Armazenamento",
+    "Icon": "bi-hdd-stack",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:storagesense",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Ativação",
+    "Icon": "bi-key",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:activation",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Bateria",
+    "Icon": "bi-battery-half",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:batterysaver",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Bluetooth",
+    "Icon": "bi-bluetooth",
+    "Color": "#489cff",
+    "Type": "Application",
+    "Value": "ms-settings:bluetooth",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Conexão remota",
+    "Icon": "bi-pc-display",
+    "Color": "#489cff",
+    "Type": "Application",
+    "Value": "mstsc.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Configurações",
+    "Icon": "bi-gear-fill",
+    "Color": "#80b9ff",
+    "Type": "Application",
+    "Value": "ms-settings:",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Configurações de som",
+    "Icon": "bi-speaker",
+    "Color": "#8cc9b8",
+    "Type": "Application",
+    "Value": "ms-settings:sound",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Configurações de vídeo",
+    "Icon": "bi-display",
+    "Color": "#80b9ff",
+    "Type": "Application",
+    "Value": "ms-settings:display",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Contas",
+    "Icon": "bi-person-circle",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:yourinfo",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Câmera",
+    "Icon": "bi-camera-video",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:camera",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Data e hora",
+    "Icon": "bi-clock",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:dateandtime",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Diagnóstico DirectX",
+    "Icon": "bi-gpu-card",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "dxdiag.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Documentos",
+    "Icon": "bi-file-earmark-text",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "shell:Personal",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Downloads",
+    "Icon": "bi-download",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "shell:Downloads",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Editor do Registro",
+    "Icon": "bi-diagram-3",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "regedit.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Energia",
+    "Icon": "bi-lightning-charge",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:powersleep",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Ethernet",
+    "Icon": "bi-ethernet",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:network-ethernet",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Explorador de arquivos",
+    "Icon": "bi-folder-fill",
+    "Color": "#f0b35a",
+    "Type": "Application",
+    "Value": "explorer.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Ferramenta de captura",
+    "Icon": "bi-scissors",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-screenclip:",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Firewall",
+    "Icon": "bi-shield-check",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "wf.msc",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Gerenciador de dispositivos",
+    "Icon": "bi-cpu",
+    "Color": "#80b9ff",
+    "Type": "Application",
+    "Value": "devmgmt.msc",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Gerenciador de tarefas",
+    "Icon": "bi-activity",
+    "Color": "#80b9ff",
+    "Type": "Application",
+    "Value": "taskmgr.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Gerenciamento de disco",
+    "Icon": "bi-device-hdd",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "diskmgmt.msc",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Idioma",
+    "Icon": "bi-translate",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:regionlanguage",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Imagens",
+    "Icon": "bi-images",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "shell:My Pictures",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Impressoras",
+    "Icon": "bi-printer",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:printers",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Informações do sistema",
+    "Icon": "bi-info-circle",
+    "Color": "#80b9ff",
+    "Type": "Application",
+    "Value": "msinfo32.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Limpeza de disco",
+    "Icon": "bi-trash",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "cleanmgr.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Lixeira",
+    "Icon": "bi-trash3",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "shell:RecycleBinFolder",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Lupa",
+    "Icon": "bi-zoom-in",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "magnify.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Mapa de caracteres",
+    "Icon": "bi-fonts",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "charmap.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Microfone",
+    "Icon": "bi-mic",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:privacy-microphone",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Microsoft Store",
+    "Icon": "bi-bag",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-windows-store:",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Monitor de desempenho",
+    "Icon": "bi-speedometer2",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "perfmon.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Monitor de recursos",
+    "Icon": "bi-graph-up",
+    "Color": "#8cc9b8",
+    "Type": "Application",
+    "Value": "resmon.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Mouse",
+    "Icon": "bi-mouse",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:mousetouchpad",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Multitarefa",
+    "Icon": "bi-window-stack",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:multitasking",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Músicas",
+    "Icon": "bi-music-note-list",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "shell:My Music",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Narrador",
+    "Icon": "bi-person-video",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "narrator.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Notificações",
+    "Icon": "bi-bell",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:notifications",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Painel de controle",
+    "Icon": "bi-gear",
+    "Color": "#ffffff",
+    "Type": "Application",
+    "Value": "control.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Paint",
+    "Icon": "bi-brush",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "mspaint.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Personalização",
+    "Icon": "bi-palette",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:personalization",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Proxy",
+    "Icon": "bi-router",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:network-proxy",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Recuperação",
+    "Icon": "bi-arrow-counterclockwise",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:recovery",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Rede e Internet",
+    "Icon": "bi-wifi",
+    "Color": "#489cff",
+    "Type": "Application",
+    "Value": "ms-settings:network",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Segurança do Windows",
+    "Icon": "bi-shield-plus",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "windowsdefender:",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Serviços",
+    "Icon": "bi-gear-wide-connected",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "services.msc",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Teclado virtual",
+    "Icon": "bi-keyboard",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "osk.exe",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Tela de bloqueio",
+    "Icon": "bi-lock",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:lockscreen",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Visualizador de eventos",
+    "Icon": "bi-journal-code",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "eventvwr.msc",
+    "Category": "Windows"
+  },
+  {
+    "Name": "VPN",
+    "Icon": "bi-shield-lock",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:vpn",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Vídeos",
+    "Icon": "bi-film",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "shell:My Video",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Wi-Fi",
+    "Icon": "bi-wifi",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:network-wifi",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Windows Update",
+    "Icon": "bi-arrow-repeat",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:windowsupdate",
+    "Category": "Windows"
+  },
+  {
+    "Name": "Área de transferência",
+    "Icon": "bi-clipboard",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": "ms-settings:clipboard",
+    "Category": "Windows"
+  },
+  {
+    "Name": "CMD",
+    "Icon": "bi-terminal",
+    "Color": "#ffffff",
+    "Type": "Command",
+    "Value": "cmd.exe",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Conexões de rede",
+    "Icon": "bi-diagram-3",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "netstat -ano",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Containers Docker",
+    "Icon": "bi-boxes",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "docker ps",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Contextos Kubernetes",
+    "Icon": "bi-diagram-3-fill",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "kubectl config get-contexts",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Distribuições WSL",
+    "Icon": "bi-terminal-fill",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "wsl --list --verbose",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Estatísticas Docker",
+    "Icon": "bi-graph-up-arrow",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "docker stats --no-stream",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Imagens Docker",
+    "Icon": "bi-layers",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "docker images",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Informações do Windows",
+    "Icon": "bi-info-circle",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "systeminfo",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "IP Config",
+    "Icon": "bi-ethernet",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "ipconfig /all",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Lista de processos",
+    "Icon": "bi-list-ul",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "tasklist",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Nome do computador",
+    "Icon": "bi-pc-display",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "hostname",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Pacotes Winget",
+    "Icon": "bi-box-arrow-in-down",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "winget list",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Ping localhost",
+    "Icon": "bi-broadcast-pin",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "ping 127.0.0.1",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "PowerShell",
+    "Icon": "bi-terminal-fill",
+    "Color": "#489cff",
+    "Type": "Command",
+    "Value": "powershell.exe",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "PowerShell 7",
+    "Icon": "bi-terminal-fill",
+    "Color": "#489cff",
+    "Type": "Command",
+    "Value": "pwsh.exe",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Redes Docker",
+    "Icon": "bi-diagram-2",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "docker network ls",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "SDKs .NET",
+    "Icon": "bi-list-columns",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "dotnet --list-sdks",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Terminal",
+    "Icon": "bi-terminal",
+    "Color": "#ffffff",
+    "Type": "Command",
+    "Value": "wt.exe",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Usuário atual",
+    "Icon": "bi-person-badge",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "whoami",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Versão do .NET",
+    "Icon": "bi-file-earmark-code",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "dotnet --info",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Versão do Git",
+    "Icon": "bi-git",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "git --version",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Versão do Java",
+    "Icon": "bi-filetype-java",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "java -version",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Versão do Node",
+    "Icon": "bi-filetype-js",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "node --version",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Versão do npm",
+    "Icon": "bi-box-seam",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "npm --version",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Versão do Python",
+    "Icon": "bi-filetype-py",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "python --version",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Versão do Windows",
+    "Icon": "bi-windows",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "winver.exe",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Volumes Docker",
+    "Icon": "bi-device-hdd",
+    "Color": "#a578e8",
+    "Type": "Command",
+    "Value": "docker volume ls",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "WSL",
+    "Icon": "bi-terminal",
+    "Color": "#f0b35a",
+    "Type": "Command",
+    "Value": "wsl.exe",
+    "Category": "Terminal"
+  },
+  {
+    "Name": "Aumentar volume",
+    "Icon": "bi-volume-up-fill",
+    "Color": "#ffffff",
+    "Type": "System",
+    "Value": "VolumeUp",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Diminuir volume",
+    "Icon": "bi-volume-down-fill",
+    "Color": "#ffffff",
+    "Type": "System",
+    "Value": "VolumeDown",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Play / Pause",
+    "Icon": "bi-play-fill",
+    "Color": "#a578e8",
+    "Type": "System",
+    "Value": "PlayPause",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Silenciar",
+    "Icon": "bi-volume-mute-fill",
+    "Color": "#ff7575",
+    "Type": "System",
+    "Value": "Mute",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "AWS Console",
+    "Icon": "bi-cloud-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://console.aws.amazon.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Azure Portal",
+    "Icon": "bi-cloud",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://portal.azure.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Cloudflare",
+    "Icon": "bi-cloud-lightning",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://dash.cloudflare.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "DigitalOcean",
+    "Icon": "bi-droplet",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://cloud.digitalocean.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Firebase",
+    "Icon": "bi-fire",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://console.firebase.google.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Google Cloud",
+    "Icon": "bi-cloud-check",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://console.cloud.google.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Grafana",
+    "Icon": "bi-graph-up",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://grafana.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Netlify",
+    "Icon": "bi-globe2",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://app.netlify.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Railway",
+    "Icon": "bi-train-front",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://railway.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Render",
+    "Icon": "bi-hdd-network",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://render.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Supabase",
+    "Icon": "bi-lightning-charge-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://supabase.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "UptimeRobot",
+    "Icon": "bi-heart-pulse",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://uptimerobot.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "Vercel",
+    "Icon": "bi-triangle-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://vercel.com",
+    "Category": "Cloud e infraestrutura"
+  },
+  {
+    "Name": "AliExpress",
+    "Icon": "bi-bag-heart",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.aliexpress.com",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Amazon",
+    "Icon": "bi-cart",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.amazon.com.br",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Canal do YouTube",
+    "Icon": "bi-camera-reels-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://studio.youtube.com",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Correios",
+    "Icon": "bi-truck",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.correios.com.br",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Google Ads",
+    "Icon": "bi-megaphone",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://ads.google.com",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Google Analytics",
+    "Icon": "bi-bar-chart",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://analytics.google.com",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Melhor Envio",
+    "Icon": "bi-box-arrow-up",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://melhorenvio.com.br",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Mercado Livre",
+    "Icon": "bi-cart4",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.mercadolivre.com.br",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Meta Business",
+    "Icon": "bi-briefcase",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://business.facebook.com",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "OLX",
+    "Icon": "bi-tag",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.olx.com.br",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Shopee",
+    "Icon": "bi-bag-check",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://shopee.com.br",
+    "Category": "Compras e negócios"
+  },
+  {
+    "Name": "Discord",
+    "Icon": "bi-discord",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://discord.com/app",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Google Contacts",
+    "Icon": "bi-person-lines-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://contacts.google.com",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Google Meet",
+    "Icon": "bi-camera-video",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://meet.google.com",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Microsoft Teams",
+    "Icon": "bi-people-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://teams.microsoft.com",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Proton Mail",
+    "Icon": "bi-envelope-lock",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://mail.proton.me",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Slack",
+    "Icon": "bi-chat",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://app.slack.com",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Telegram",
+    "Icon": "bi-telegram",
+    "Color": "#489cff",
+    "Type": "Website",
+    "Value": "https://web.telegram.org",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "WhatsApp",
+    "Icon": "bi-whatsapp",
+    "Color": "#25d366",
+    "Type": "Website",
+    "Value": "https://web.whatsapp.com",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Zoom",
+    "Icon": "bi-camera-video-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://zoom.us",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": ".NET",
+    "Icon": "bi-file-earmark-code",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://dotnet.microsoft.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Arduino",
+    "Icon": "bi-cpu-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.arduino.cc",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Bitbucket",
+    "Icon": "bi-code-square",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://bitbucket.org",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Bootstrap",
+    "Icon": "bi-bootstrap-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://getbootstrap.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Bootstrap Icons",
+    "Icon": "bi-bootstrap",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://icons.getbootstrap.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "CodePen",
+    "Icon": "bi-code",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://codepen.io",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "DevDocs",
+    "Icon": "bi-book-half",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://devdocs.io",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Docker Hub",
+    "Icon": "bi-boxes",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://hub.docker.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Draw.io",
+    "Icon": "bi-diagram-3",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://app.diagrams.net",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Espressif",
+    "Icon": "bi-motherboard",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.espressif.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Excalidraw",
+    "Icon": "bi-pencil-square",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://excalidraw.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "GitHub Actions",
+    "Icon": "bi-play-circle",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://github.com/features/actions",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "GitLab",
+    "Icon": "bi-git",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://gitlab.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "JetBrains",
+    "Icon": "bi-braces",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.jetbrains.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "JSFiddle",
+    "Icon": "bi-filetype-js",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://jsfiddle.net",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "JSON Editor Online",
+    "Icon": "bi-filetype-json",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://jsoneditoronline.org",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "MDN",
+    "Icon": "bi-filetype-html",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://developer.mozilla.org",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "npm",
+    "Icon": "bi-box-seam",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.npmjs.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "PyPI",
+    "Icon": "bi-filetype-py",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://pypi.org",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Raspberry Pi",
+    "Icon": "bi-motherboard-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.raspberrypi.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Regex101",
+    "Icon": "bi-braces-asterisk",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://regex101.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Replit",
+    "Icon": "bi-terminal",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://replit.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "StackBlitz",
+    "Icon": "bi-lightning",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://stackblitz.com",
+    "Category": "Desenvolvimento"
+  },
+  {
+    "Name": "Coolors",
+    "Icon": "bi-palette2",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://coolors.co",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Cults3D",
+    "Icon": "bi-gem",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://cults3d.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "EasyEDA",
+    "Icon": "bi-diagram-2",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://easyeda.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Font Awesome",
+    "Icon": "bi-flag",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://fontawesome.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Google Fonts",
+    "Icon": "bi-type",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://fonts.google.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "GrabCAD",
+    "Icon": "bi-wrench-adjustable",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://grabcad.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "KiCad",
+    "Icon": "bi-cpu",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.kicad.org",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "MakerWorld",
+    "Icon": "bi-box-seam-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://makerworld.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Onshape",
+    "Icon": "bi-rulers",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.onshape.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Pexels",
+    "Icon": "bi-camera-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.pexels.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Photopea",
+    "Icon": "bi-image-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.photopea.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Printables",
+    "Icon": "bi-printer",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.printables.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Thangs",
+    "Icon": "bi-layers-half",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://thangs.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Thingiverse",
+    "Icon": "bi-boxes",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.thingiverse.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Tinkercad",
+    "Icon": "bi-bounding-box-circles",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.tinkercad.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Unsplash",
+    "Icon": "bi-camera",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://unsplash.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Wokwi",
+    "Icon": "bi-cpu",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://wokwi.com",
+    "Category": "Design e fabricação"
+  },
+  {
+    "Name": "Coursera",
+    "Icon": "bi-mortarboard-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.coursera.org",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "Duolingo",
+    "Icon": "bi-chat-dots",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.duolingo.com",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "freeCodeCamp",
+    "Icon": "bi-fire",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.freecodecamp.org",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "Google Acadêmico",
+    "Icon": "bi-mortarboard",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://scholar.google.com",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "Internet Archive",
+    "Icon": "bi-archive",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://archive.org",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "Khan Academy",
+    "Icon": "bi-book-half",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://pt.khanacademy.org",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "Udemy",
+    "Icon": "bi-easel",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.udemy.com",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "W3Schools",
+    "Icon": "bi-filetype-html",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.w3schools.com",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "Wikipedia",
+    "Icon": "bi-book",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://pt.wikipedia.org",
+    "Category": "Educação e pesquisa"
+  },
+  {
+    "Name": "Epic Games Store",
+    "Icon": "bi-controller",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://store.epicgames.com",
+    "Category": "Games"
+  },
+  {
+    "Name": "GeForce NOW",
+    "Icon": "bi-gpu-card",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://play.geforcenow.com",
+    "Category": "Games"
+  },
+  {
+    "Name": "GOG",
+    "Icon": "bi-joystick",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.gog.com",
+    "Category": "Games"
+  },
+  {
+    "Name": "Itch.io",
+    "Icon": "bi-joystick",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://itch.io",
+    "Category": "Games"
+  },
+  {
+    "Name": "Minecraft",
+    "Icon": "bi-bricks",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.minecraft.net",
+    "Category": "Games"
+  },
+  {
+    "Name": "Nexus Mods",
+    "Icon": "bi-puzzle",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.nexusmods.com",
+    "Category": "Games"
+  },
+  {
+    "Name": "Roblox",
+    "Icon": "bi-box",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.roblox.com",
+    "Category": "Games"
+  },
+  {
+    "Name": "Steam Web",
+    "Icon": "bi-steam",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://store.steampowered.com",
+    "Category": "Games"
+  },
+  {
+    "Name": "SteamDB",
+    "Icon": "bi-database",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://steamdb.info",
+    "Category": "Games"
+  },
+  {
+    "Name": "Xbox Cloud Gaming",
+    "Icon": "bi-xbox",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.xbox.com/play",
+    "Category": "Games"
+  },
+  {
+    "Name": "Civitai",
+    "Icon": "bi-images",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://civitai.com",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Claude",
+    "Icon": "bi-chat-square-text",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://claude.ai",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Copilot",
+    "Icon": "bi-robot",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://copilot.microsoft.com",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Gemini",
+    "Icon": "bi-stars",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://gemini.google.com",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Google AI Studio",
+    "Icon": "bi-magic",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://aistudio.google.com",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Hugging Face",
+    "Icon": "bi-emoji-smile",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://huggingface.co",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "NotebookLM",
+    "Icon": "bi-journal-bookmark",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://notebooklm.google.com",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Ollama",
+    "Icon": "bi-terminal",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://ollama.com",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "OpenAI Platform",
+    "Icon": "bi-cpu",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://platform.openai.com",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Perplexity",
+    "Icon": "bi-search-heart",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.perplexity.ai",
+    "Category": "Inteligência artificial"
+  },
+  {
+    "Name": "Azure DevOps",
+    "Icon": "bi-diagram-3",
+    "Color": "#489cff",
+    "Type": "Website",
+    "Value": "https://dev.azure.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Bing",
+    "Icon": "bi-search",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.bing.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Canva",
+    "Icon": "bi-palette",
+    "Color": "#8cc9b8",
+    "Type": "Website",
+    "Value": "https://www.canva.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "ChatGPT",
+    "Icon": "bi-chat-dots",
+    "Color": "#8cc9b8",
+    "Type": "Website",
+    "Value": "https://chatgpt.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "DuckDuckGo",
+    "Icon": "bi-shield-check",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://duckduckgo.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Fast.com",
+    "Icon": "bi-speedometer2",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://fast.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Figma",
+    "Icon": "bi-palette",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.figma.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "GitHub",
+    "Icon": "bi-github",
+    "Color": "#ffffff",
+    "Type": "Website",
+    "Value": "https://github.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Gmail",
+    "Icon": "bi-envelope",
+    "Color": "#ff4545",
+    "Type": "Website",
+    "Value": "https://mail.google.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Google",
+    "Icon": "bi-google",
+    "Color": "#80b9ff",
+    "Type": "Website",
+    "Value": "https://google.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Google Calendar",
+    "Icon": "bi-calendar",
+    "Color": "#489cff",
+    "Type": "Website",
+    "Value": "https://calendar.google.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Google Drive",
+    "Icon": "bi-cloud",
+    "Color": "#80b9ff",
+    "Type": "Website",
+    "Value": "https://drive.google.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Google Earth",
+    "Icon": "bi-globe-americas",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://earth.google.com/web",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Google Fotos",
+    "Icon": "bi-image-alt",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://photos.google.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Google Notícias",
+    "Icon": "bi-newspaper",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://news.google.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "LinkedIn",
+    "Icon": "bi-linkedin",
+    "Color": "#489cff",
+    "Type": "Website",
+    "Value": "https://linkedin.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Microsoft Learn",
+    "Icon": "bi-book",
+    "Color": "#489cff",
+    "Type": "Website",
+    "Value": "https://learn.microsoft.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Notion",
+    "Icon": "bi-journal",
+    "Color": "#ffffff",
+    "Type": "Website",
+    "Value": "https://www.notion.so",
+    "Category": "Internet"
+  },
+  {
+    "Name": "NuGet",
+    "Icon": "bi-box",
+    "Color": "#489cff",
+    "Type": "Website",
+    "Value": "https://www.nuget.org",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Speedtest",
+    "Icon": "bi-speedometer",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.speedtest.net",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Spotify Web",
+    "Icon": "bi-spotify",
+    "Color": "#1db954",
+    "Type": "Website",
+    "Value": "https://open.spotify.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Stack Overflow",
+    "Icon": "bi-stack-overflow",
+    "Color": "#f48024",
+    "Type": "Website",
+    "Value": "https://stackoverflow.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Trello",
+    "Icon": "bi-kanban",
+    "Color": "#489cff",
+    "Type": "Website",
+    "Value": "https://trello.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Twitch",
+    "Icon": "bi-twitch",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.twitch.tv",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Wayback Machine",
+    "Icon": "bi-clock-history",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://web.archive.org",
+    "Category": "Internet"
+  },
+  {
+    "Name": "YouTube",
+    "Icon": "bi-youtube",
+    "Color": "#ff4545",
+    "Type": "Website",
+    "Value": "https://www.youtube.com",
+    "Category": "Internet"
+  },
+  {
+    "Name": "Apple Music",
+    "Icon": "bi-music-note",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://music.apple.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Crunchyroll",
+    "Icon": "bi-play-circle",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.crunchyroll.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Deezer",
+    "Icon": "bi-music-note-beamed",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.deezer.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Disney+",
+    "Icon": "bi-stars",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.disneyplus.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Max",
+    "Icon": "bi-tv",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.max.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Netflix",
+    "Icon": "bi-film",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.netflix.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Prime Video",
+    "Icon": "bi-play-btn",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.primevideo.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "SoundCloud",
+    "Icon": "bi-cloud",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://soundcloud.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Vimeo",
+    "Icon": "bi-camera-video-fill",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://vimeo.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "YouTube Music",
+    "Icon": "bi-music-note",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://music.youtube.com",
+    "Category": "Multimídia"
+  },
+  {
+    "Name": "Asana",
+    "Icon": "bi-list-task",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://app.asana.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "ClickUp",
+    "Icon": "bi-check-circle",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://app.clickup.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "DeepL",
+    "Icon": "bi-chat-left-text",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.deepl.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Dropbox",
+    "Icon": "bi-dropbox",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.dropbox.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Docs",
+    "Icon": "bi-file-earmark-word",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://docs.google.com/document",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Keep",
+    "Icon": "bi-sticky",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://keep.google.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Maps",
+    "Icon": "bi-geo-alt",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://maps.google.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Sheets",
+    "Icon": "bi-file-earmark-spreadsheet",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://sheets.google.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Slides",
+    "Icon": "bi-file-earmark-slides",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://slides.google.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Tasks",
+    "Icon": "bi-list-check",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://tasks.google.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Google Tradutor",
+    "Icon": "bi-translate",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://translate.google.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Jira",
+    "Icon": "bi-kanban",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.atlassian.com/software/jira",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Microsoft 365",
+    "Icon": "bi-grid",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.microsoft365.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Miro",
+    "Icon": "bi-columns-gap",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://miro.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "OneDrive",
+    "Icon": "bi-cloud-arrow-down",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://onedrive.live.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Outlook Web",
+    "Icon": "bi-envelope-paper",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://outlook.live.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Todoist",
+    "Icon": "bi-check2-all",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://todoist.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "WeTransfer",
+    "Icon": "bi-send",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://wetransfer.com",
+    "Category": "Produtividade"
+  },
+  {
+    "Name": "Bluesky",
+    "Icon": "bi-chat-heart",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://bsky.app",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "Facebook",
+    "Icon": "bi-facebook",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.facebook.com",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "Instagram",
+    "Icon": "bi-instagram",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.instagram.com",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "Mastodon",
+    "Icon": "bi-mastodon",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://mastodon.social",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "Pinterest",
+    "Icon": "bi-pinterest",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.pinterest.com",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "Reddit",
+    "Icon": "bi-reddit",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.reddit.com",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "Microsoft Teams",
+    "Icon": "bi-microsoft-teams",
+    "Color": "#6264a7",
+    "Type": "Application",
+    "Value": "msteams:",
+    "Category": "Comunicação"
+  },
+  {
+    "Name": "Threads",
+    "Icon": "bi-threads",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.threads.net",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "TikTok",
+    "Icon": "bi-tiktok",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://www.tiktok.com",
+    "Category": "Redes sociais"
+  },
+  {
+    "Name": "X",
+    "Icon": "bi-twitter-x",
+    "Color": "#a578e8",
+    "Type": "Website",
+    "Value": "https://x.com",
+    "Category": "Redes sociais"
+  }
+]

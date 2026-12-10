@@ -12,7 +12,7 @@
     <main class="main-content flex-grow-1">
         <div class="wave-decoration"></div>
 
-        <PageHeader UserName="Cleiton" IsConnected="@_isConnected" Port="@_deviceComPort" BaudRate="_baundRate" />
+        <PageHeader UserName="User" IsConnected="@_isConnected" Port="@_deviceComPort" BaudRate="_baundRate" OnReconnect="TryReconnectAsync" />
 
         <!-- DASHBOARD SUPERIOR -->
         <div class="row g-3 mb-3">
@@ -44,19 +44,8 @@
             </div>
         </div>
 
-        @* 
-        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#deviceKeyModal" @onclick="TestModal">
-
-
-
-
-
-            Configurar atalho
-
-        </button> *@
-
     </main>
-    <DeviceKeyModal @ref="_modal"  OnSave="SaveShortcutAsync" />
+    <DeviceKeyModal @ref="_modal" OnSave="SaveShortcutAsync" />
 
 </div>
 

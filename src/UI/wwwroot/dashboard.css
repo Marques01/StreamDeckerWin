@@ -1,4 +1,201 @@
 /* =====================================================
+   CATEGORIAS DOS ATALHOS
+===================================================== */
+
+.shortcut-categories {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 12px 0;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #454052 transparent;
+}
+
+.shortcut-category {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 13px;
+    border: 1px solid #383644;
+    border-radius: 20px;
+    background: #25252f;
+    color: #b9b7c9;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+    .shortcut-category:hover {
+        background: #30283e;
+        border-color: #7955b3;
+        color: #ffffff;
+    }
+
+    .shortcut-category.selected {
+        background: #35284d;
+        border-color: #9571d8;
+        color: #c4a5ff;
+    }
+
+
+/* =====================================================
+   LISTA DE ATALHOS
+===================================================== */
+
+.shortcut-apps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    max-height: 260px;
+    overflow-y: auto;
+    padding: 2px 5px 5px 2px;
+    scrollbar-width: thin;
+    scrollbar-color: #454052 transparent;
+}
+
+.shortcut-app {
+    min-height: 90px;
+}
+
+
+/* =====================================================
+   NENHUM ATALHO ENCONTRADO
+===================================================== */
+
+.shortcut-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 140px;
+    padding: 20px;
+    color: #aaa8bd;
+    text-align: center;
+}
+
+    .shortcut-empty i {
+        font-size: 28px;
+        color: #9571d8;
+        opacity: .7;
+    }
+
+    .shortcut-empty span {
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    .shortcut-empty small {
+        font-size: 11px;
+        color: #77758f;
+    }
+
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+.shortcut-apps::-webkit-scrollbar,
+.shortcut-categories::-webkit-scrollbar {
+    width: 5px;
+    height: 4px;
+}
+
+.shortcut-apps::-webkit-scrollbar-track,
+.shortcut-categories::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.shortcut-apps::-webkit-scrollbar-thumb,
+.shortcut-categories::-webkit-scrollbar-thumb {
+    background: #454052;
+    border-radius: 10px;
+}
+
+    .shortcut-apps::-webkit-scrollbar-thumb:hover,
+    .shortcut-categories::-webkit-scrollbar-thumb:hover {
+        background: #7955b3;
+    }
+
+/*
+    BOTAO RECONECTAR
+*/
+
+.connection-status.connection-offline {
+    background: #321e26;
+    border-color: #ef444433;
+}
+
+    .connection-status.connection-offline strong {
+        color: #fca5a5;
+    }
+
+    .connection-status.connection-offline small {
+        color: #c49a9f;
+    }
+
+.btn-reconnect {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fca5a5;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+    .btn-reconnect i {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 18px;
+        height: 18px;
+        font-size: 18px;
+        line-height: 1;
+        transform-origin: center center;
+    }
+
+        .btn-reconnect i::before {
+            display: block;
+            line-height: 1;
+            vertical-align: 0;
+        }
+
+    .btn-reconnect:hover:not(:disabled) {
+        background: rgba(239, 68, 68, 0.25);
+        color: #ffffff;
+    }
+
+    .btn-reconnect:disabled {
+        opacity: 0.6;
+        cursor: wait;
+    }
+
+.reconnecting {
+    animation: reconnect-spin 1s linear infinite;
+    transform-origin: center center;
+}
+
+@keyframes reconnect-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =====================================================
    01. IDENTIDADE VISUAL E ESTRUTURA GERAL
 ===================================================== */
 

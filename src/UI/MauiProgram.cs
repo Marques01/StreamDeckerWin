@@ -42,7 +42,7 @@ namespace UI
 
             builder.Services.AddScoped<IShortcutExecutor, ApplicationExecutor>();
             builder.Services.AddScoped<IShortcutExecutor, WebsiteExecutor>();
-            builder.Services.AddScoped<IShortcutExecutor, CommandExecutor>();
+            builder.Services.AddScoped<IShortcutExecutor, CommandShortcutExecutor>();
 #if WINDOWS
             //builder.ConfigureLifecycleEvents(events =>
             //{

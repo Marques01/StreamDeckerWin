@@ -1,4 +1,6 @@
 ﻿@using UI.Models
+@using UI.Services
+@using UI.Services.Interfaces
 
 <div class="modal fade" id="deviceKeyModal" tabindex="-1" aria-labelledby="deviceKeyModalLabel" aria-hidden="true">
 
@@ -11,8 +13,7 @@
 
                 <div class="d-flex align-items-center gap-3">
 
-                    <div class="shortcut-preview"
-                         style="color: @SelectedColor">
+                    <div class="shortcut-preview" style="color: @SelectedColor">
                         <i class="bi @SelectedIcon"></i>
                     </div>
 
@@ -59,11 +60,20 @@
 
                 </div>
 
-                <!-- Pesquisa -->
-                <label class="shortcut-label mt-4">
-                    Atalhos disponíveis
-                </label>
+                <!-- Quantidade de atalhos -->
+                <div class="d-flex justify-content-between align-items-center mt-4 mb-2">
 
+                    <label class="shortcut-label mb-0">
+                        Atalhos disponíveis
+                    </label>
+
+                    <small class="shortcut-muted">
+                        @FilteredApplications.Count() atalhos
+                    </small>
+
+                </div>
+
+                <!-- Pesquisa -->
                 <div class="shortcut-search">
 
                     <i class="bi bi-search"></i>
@@ -75,7 +85,23 @@
 
                 </div>
 
-                <!-- Lista de aplicativos -->
+                <!-- Categorias -->
+                <div class="shortcut-categories">
+
+                    @foreach (var category in Categories)
+                    {
+                        <button type="button"
+                                class="shortcut-category @(SelectedCategory == category ? "selected" : "")"
+                                @onclick="() => SelectedCategory = category">
+
+                            @category
+
+                        </button>
+                    }
+
+                </div>
+
+                <!-- Lista de atalhos -->
                 <div class="shortcut-apps">
 
                     @foreach (var app in FilteredApplications)
@@ -84,9 +110,7 @@
                                 class="shortcut-app @(SelectedApp == app.Name ? "selected" : "")"
                                 @onclick="() => SelectApplication(app)">
 
-                            <i class="bi @app.Icon"
-                               style="color: @app.Color">
-                            </i>
+                            <i class="bi @app.Icon" style="color: @app.Color"></i>
 
                             <span>@app.Name</span>
 
@@ -104,8 +128,14 @@
 
                 @if (!FilteredApplications.Any())
                 {
-                    <div class="shortcut-muted text-center py-3">
-                        Nenhum atalho encontrado.
+                    <div class="shortcut-empty">
+
+                        <i class="bi bi-search"></i>
+
+                        <span>Nenhum atalho encontrado.</span>
+
+                        <small>Tente pesquisar outro nome ou categoria.</small>
+
                     </div>
                 }
 
@@ -133,7 +163,7 @@
 
                     <input type="text"
                            class="shortcut-input"
-                           placeholder="Informe o destino do atalho"
+                           placeholder="@GetValuePlaceholder()"
                            @bind="SelectedValue"
                            @bind:event="oninput" />
 
@@ -146,7 +176,7 @@
 
                     <span>
                         A ação será executada ao pressionar
-                        o botão físico do Productivity Hub.
+                        o botão físico do ACM Hub.
                     </span>
 
                 </div>
@@ -159,7 +189,9 @@
                 <button type="button"
                         class="shortcut-cancel"
                         data-bs-dismiss="modal">
+
                     Cancelar
+
                 </button>
 
                 <button type="button"
@@ -188,6 +220,7 @@
 
     private string ButtonIdentifier = string.Empty;
     private string Search = string.Empty;
+    private string SelectedCategory = "Todos";
     private string SelectedApp = string.Empty;
     private string SelectedName = string.Empty;
     private string SelectedValue = string.Empty;
@@ -196,150 +229,35 @@
 
     private ShortcutType SelectedType = ShortcutType.Application;
 
+    private readonly IShortcutCatalogServices _shortcutCatalogService = new ShortcutCatalogServices();
+
+    private IEnumerable<DeviceShortcutModel> Applications = Enumerable.Empty<DeviceShortcutModel>();
+
     private bool CanSave =>
         !string.IsNullOrWhiteSpace(ButtonIdentifier) &&
         !string.IsNullOrWhiteSpace(SelectedName) &&
         !string.IsNullOrWhiteSpace(SelectedValue);
 
-    private readonly List<DeviceShortcutModel> Applications = new()
-    {
-        new()
-        {
-            Name = "Visual Studio",
-            Icon = "bi-code-slash",
-            Color = "#a578e8",
-            Type = ShortcutType.Application,
-            Value = "devenv.exe"
-        },
-        new()
-        {
-            Name = "Steam",
-            Icon = "bi-steam",
-            Color = "#66b5ed",
-            Type = ShortcutType.Application,
-            Value = "steam://open/main"
-        },
-        new()
-        {
-            Name = "Outlook",
-            Icon = "bi-envelope-fill",
-            Color = "#489cff",
-            Type = ShortcutType.Application,
-            Value = "outlook.exe"
-        },
-        new()
-        {
-            Name = "Docker",
-            Icon = "bi-box-seam",
-            Color = "#2496ed",
-            Type = ShortcutType.Application,
-            Value = "Docker Desktop.exe"
-        },
-        new()
-        {
-            Name = "Calculadora",
-            Icon = "bi-calculator",
-            Color = "#8cc9b8",
-            Type = ShortcutType.Application,
-            Value = "calc.exe"
-        },
-        new()
-        {
-            Name = "Bloco de notas",
-            Icon = "bi-journal-text",
-            Color = "#80b9ff",
-            Type = ShortcutType.Application,
-            Value = "notepad.exe"
-        },
-        new()
-        {
-            Name = "YouTube",
-            Icon = "bi-youtube",
-            Color = "#ff4545",
-            Type = ShortcutType.Website,
-            Value = "https://www.youtube.com"
-        },
-        new()
-        {
-            Name = "GitHub",
-            Icon = "bi-github",
-            Color = "#ffffff",
-            Type = ShortcutType.Website,
-            Value = "https://github.com"
-        },
-        new()
-        {
-            Name = "Google",
-            Icon = "bi-google",
-            Color = "#80b9ff",
-            Type = ShortcutType.Website,
-            Value = "https://google.com"
-        },
-        new()
-        {
-            Name = "Terminal",
-            Icon = "bi-terminal",
-            Color = "#ffffff",
-            Type = ShortcutType.Command,
-            Value = "wt.exe"
-        },
-        new()
-        {
-            Name = "PowerShell",
-            Icon = "bi-terminal-fill",
-            Color = "#489cff",
-            Type = ShortcutType.Command,
-            Value = "powershell.exe"
-        },
-        new()
-        {
-            Name = "CMD",
-            Icon = "bi-terminal",
-            Color = "#ffffff",
-            Type = ShortcutType.Command,
-            Value = "cmd.exe"
-        },
-        new()
-        {
-            Name = "Aumentar volume",
-            Icon = "bi-volume-up-fill",
-            Color = "#ffffff",
-            Type = ShortcutType.System,
-            Value = "VolumeUp"
-        },
-        new()
-        {
-            Name = "Diminuir volume",
-            Icon = "bi-volume-down-fill",
-            Color = "#ffffff",
-            Type = ShortcutType.System,
-            Value = "VolumeDown"
-        },
-        new()
-        {
-            Name = "Play / Pause",
-            Icon = "bi-play-fill",
-            Color = "#a578e8",
-            Type = ShortcutType.System,
-            Value = "PlayPause"
-        },
-        new()
-        {
-            Name = "Silenciar",
-            Icon = "bi-volume-mute-fill",
-            Color = "#ff7575",
-            Type = ShortcutType.System,
-            Value = "Mute"
-        }
-    };
-
     private IEnumerable<DeviceShortcutModel> FilteredApplications =>
-        Applications.Where(app =>
-            app.Type == SelectedType &&
-            app.Name.Contains(
-                Search,
-                StringComparison.OrdinalIgnoreCase));
+        Applications.Where(x =>
+            x.Type == SelectedType &&
+            (SelectedCategory == "Todos" || x.Category == SelectedCategory) &&
+            x.Name.Contains(Search, StringComparison.OrdinalIgnoreCase))
+        .OrderBy(x => x.Name);
 
+    private IEnumerable<string> Categories =>
+        Applications
+            .Where(x => x.Type == SelectedType)
+            .Select(x => x.Category)
+            .Where(x => !string.IsNullOrWhiteSpace(x))
+            .Distinct()
+            .OrderBy(x => x)
+            .Prepend("Todos");
+
+    protected override async Task OnInitializedAsync()
+    {
+        Applications = await _shortcutCatalogService.GetShortcutsAsync();
+    }
 
     public void LoadShortcut(DeviceShortcutModel shortcut)
     {
@@ -352,11 +270,10 @@
         SelectedColor = shortcut.Color;
         SelectedType = shortcut.Type;
 
-        Search = string.Empty;
+        ResetFilters();
 
         StateHasChanged();
     }
-
 
     private void SelectApplication(DeviceShortcutModel app)
     {
@@ -368,7 +285,6 @@
         SelectedValue = app.Value;
     }
 
-
     private void ChangeType(ShortcutType type)
     {
         if (SelectedType == type)
@@ -376,15 +292,24 @@
 
         SelectedType = type;
 
+        ResetSelection();
+        ResetFilters();
+    }
+
+    private void ResetFilters()
+    {
+        Search = string.Empty;
+        SelectedCategory = "Todos";
+    }
+
+    private void ResetSelection()
+    {
         SelectedApp = string.Empty;
         SelectedName = string.Empty;
         SelectedValue = string.Empty;
-        SelectedIcon = GetTypeIcon(type);
+        SelectedIcon = GetTypeIcon(SelectedType);
         SelectedColor = "#a578e8";
-
-        Search = string.Empty;
     }
-
 
     private async Task SaveAsync()
     {
@@ -404,7 +329,6 @@
         await OnSave.InvokeAsync(shortcut);
     }
 
-
     private string GetValueLabel() => SelectedType switch
     {
         ShortcutType.Application => "Caminho do executável",
@@ -414,6 +338,14 @@
         _ => "Destino"
     };
 
+    private string GetValuePlaceholder() => SelectedType switch
+    {
+        ShortcutType.Application => "Ex.: calc.exe",
+        ShortcutType.Website => "Ex.: https://www.google.com",
+        ShortcutType.Command => "Ex.: docker ps",
+        ShortcutType.System => "Ex.: VolumeUp",
+        _ => "Informe o destino do atalho"
+    };
 
     private string GetTypeIcon(ShortcutType type) => type switch
     {
@@ -423,7 +355,6 @@
         ShortcutType.System => "bi-gear",
         _ => "bi-grid"
     };
-
 
     private string GetTypeName(ShortcutType type) => type switch
     {

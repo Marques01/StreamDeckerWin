@@ -2,16 +2,40 @@
 
     <div>
         <h1>Olá, @UserName!</h1>
-        <p>Seu Stream Deck está conectado e pronto para uso.</p>
+
+        <p>
+            @(IsConnected
+                ? "Seu ACM Hub está conectado e pronto para uso."
+                : "Seu ACM Hub está desconectado.")
+        </p>
     </div>
 
-    <div class="connection-status d-flex align-items-center gap-2">
+    <div class="connection-status d-flex align-items-center gap-2 @(!IsConnected ? "connection-offline" : "")">
+
         <span class="@(IsConnected ? "status-dot-connected" : "status-dot-desconected")"></span>
 
         <div>
             <strong>@(IsConnected ? "Conectado" : "Desconectado")</strong>
-            <small>@Port @(BaudRate != 0 ? BaudRate : "")</small>
+
+            <small>
+                @(IsConnected ? $"{Port} {BaudRate}" : "Sem conexão")
+            </small>
         </div>
+
+        @if (!IsConnected)
+        {
+            <button type="button"
+                    class="btn-reconnect"
+                    title="Tentar reconectar"
+                    aria-label="Tentar reconectar"
+                    disabled="@IsReconnecting"
+                    @onclick="ReconnectAsync">
+
+                <i class="bi bi-arrow-clockwise @(IsReconnecting ? "reconnecting" : "")"></i>
+
+            </button>
+        }
+
     </div>
 
 </header>
@@ -20,7 +44,26 @@
     [Parameter] public string UserName { get; set; } = "";
     [Parameter] public string Port { get; set; } = string.Empty;
     [Parameter] public int BaudRate { get; set; }
+    [Parameter] public bool IsConnected { get; set; }
+    [Parameter] public EventCallback OnReconnect { get; set; }
 
-    [Parameter]
-    public bool IsConnected { get; set; }
+    private bool IsReconnecting { get; set; }
+
+    private async Task ReconnectAsync()
+    {
+        if (IsReconnecting)
+            return;
+
+        try
+        {
+            IsReconnecting = true;
+
+            await Task.Delay(3300);
+            await OnReconnect.InvokeAsync();
+        }
+        finally
+        {
+            IsReconnecting = false;
+        }
+    }
 }
