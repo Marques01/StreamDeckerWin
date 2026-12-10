@@ -14,21 +14,16 @@ namespace UI.Services
 
         private PerformanceCounter? cpuCounter;
         private PerformanceCounter? diskCounter;
-        private PerformanceCounterCategory? gpuCategory;
-        private readonly Dictionary<string, PerformanceCounter> gpuCounters = new();
 
         private readonly List<int> cpuHistory = Enumerable.Repeat(35, HistorySize).ToList();
         private readonly List<int> ramHistory = Enumerable.Repeat(34, HistorySize).ToList();
-        private readonly List<int> gpuHistory = Enumerable.Repeat(0, HistorySize).ToList();
 
         public int CpuUsage { get; private set; }
         public int RamUsage { get; private set; } = 34;
-        public int GpuUsage { get; private set; }
         public int DiskUsage { get; private set; }
 
         public IReadOnlyList<int> CpuHistory => cpuHistory;
         public IReadOnlyList<int> RamHistory => ramHistory;
-        public IReadOnlyList<int> GpuHistory => gpuHistory;
 
         public SystemMetricsService()
         {
@@ -40,8 +35,6 @@ namespace UI.Services
 
             diskCounter = new PerformanceCounter("PhysicalDisk", "% Disk Time", "_Total");
             diskCounter.NextValue();
-
-            gpuCategory = new PerformanceCounterCategory("GPU Engine");
         }
 
         /// <summary>Atualiza todas as métricas de uma vez.</summary>
@@ -49,7 +42,7 @@ namespace UI.Services
         {
             UpdateCpu();
             UpdateRam();
-            UpdateGpu();
+            //UpdateGpu();
             UpdateDisk();
         }
 
@@ -74,51 +67,6 @@ namespace UI.Services
 
             Push(ramHistory, RamUsage);
         }
-
-        private void UpdateGpu()
-        {
-            if (!OperatingSystem.IsWindows() || gpuCategory is null)
-                return;
-
-            try
-            {
-                var instances = gpuCategory
-                    .GetInstanceNames()
-                    .Where(i => i.Contains("engtype_3D", StringComparison.OrdinalIgnoreCase))
-                    .ToHashSet(StringComparer.OrdinalIgnoreCase);
-
-                foreach (var instance in instances)
-                {
-                    if (gpuCounters.ContainsKey(instance))
-                        continue;
-
-                    var counter = new PerformanceCounter("GPU Engine", "% Utilization Percentage", instance);
-                    counter.NextValue();
-                    gpuCounters[instance] = counter;
-                }
-
-                foreach (var instance in gpuCounters.Keys.Except(instances).ToList())
-                {
-                    gpuCounters[instance].Dispose();
-                    gpuCounters.Remove(instance);
-                }
-
-                GpuUsage = Math.Clamp(
-                    (int)Math.Round(gpuCounters.Values
-                        .Select(c => c.NextValue())
-                        .DefaultIfEmpty()
-                        .Max()),
-                    0,
-                    100);
-            }
-            catch (InvalidOperationException)
-            {
-                GpuUsage = 0;
-            }
-
-            Push(gpuHistory, GpuUsage);
-        }
-
         private void UpdateDisk()
         {
             if (!OperatingSystem.IsWindows() || diskCounter is null)
@@ -137,11 +85,6 @@ namespace UI.Services
         {
             cpuCounter?.Dispose();
             diskCounter?.Dispose();
-
-            foreach (var counter in gpuCounters.Values)
-                counter.Dispose();
-
-            gpuCounters.Clear();
         }
 
         [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]

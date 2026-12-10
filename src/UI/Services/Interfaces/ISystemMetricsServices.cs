@@ -10,10 +10,7 @@
         int CpuUsage { get; }
 
         /// <summary>Percentual atual de uso de RAM.</summary>
-        int RamUsage { get; }
-
-        /// <summary>Percentual atual de uso da GPU.</summary>
-        int GpuUsage { get; }
+        int RamUsage { get; }              
 
         /// <summary>Percentual atual de uso do disco.</summary>
         int DiskUsage { get; }
@@ -23,9 +20,6 @@
 
         /// <summary>Histórico de uso de RAM.</summary>
         IReadOnlyList<int> RamHistory { get; }
-
-        /// <summary>Histórico de uso da GPU.</summary>
-        IReadOnlyList<int> GpuHistory { get; }
 
         /// <summary>Atualiza todas as métricas de uma vez.</summary>
         void Update();

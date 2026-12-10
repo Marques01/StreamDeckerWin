@@ -1,10 +1,15 @@
 ﻿using CommunityToolkit.Maui;
 using Microsoft.Extensions.Logging;
-using Microsoft.Maui.LifecycleEvents;
+using UI.Executors;
+using UI.Executors.Interfaces;
+using UI.Factories;
+using UI.Factories.Interfaces;
 using UI.Services;
+using UI.Services.Interfaces;
+
+
 
 #if WINDOWS
-using Microsoft.UI.Windowing;
 #endif
 
 namespace UI
@@ -30,6 +35,14 @@ namespace UI
             builder.Services.AddSingleton<MediaService>();
             builder.Services.AddSingleton<VolumeService>();
 
+
+            builder.Services.AddSingleton<IShortcutServices, ShortcutServices>();
+
+            builder.Services.AddScoped<IShortcutFactory, ShortcutFactory>();
+
+            builder.Services.AddScoped<IShortcutExecutor, ApplicationExecutor>();
+            builder.Services.AddScoped<IShortcutExecutor, WebsiteExecutor>();
+            builder.Services.AddScoped<IShortcutExecutor, CommandExecutor>();
 #if WINDOWS
             //builder.ConfigureLifecycleEvents(events =>
             //{

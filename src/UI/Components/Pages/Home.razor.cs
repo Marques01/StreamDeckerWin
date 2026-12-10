@@ -3,8 +3,15 @@ using System.Runtime.Versioning;
 using UI.ConnectionHub;
 using UI.ConnectionHub.Interfaces;
 using UI.Dto.Interfaces;
+using UI.Executors;
+using UI.Executors.Interfaces;
+using UI.Factories;
+using UI.Factories.Interfaces;
+using UI.Models;
 using UI.Providers;
 using UI.Providers.Interfaces;
+using UI.Services;
+using UI.Services.Interfaces;
 
 namespace UI.Components.Pages
 {
@@ -19,7 +26,15 @@ namespace UI.Components.Pages
         private string _deviceComPort = string.Empty;
         private bool _isConnected = false;
 
+        private readonly IShortcutServices _shortcutServices = new ShortcutServices();
+
         private readonly IDeviceFinder _deviceFinder = new Esp32DeviceFinder();
+
+    
+
+
+        private DeviceKeyModal? _modal;
+        private IEnumerable<DeviceShortcutModel> _shortcuts = Enumerable.Empty<DeviceShortcutModel>();
 
         protected override async Task OnInitializedAsync()
         {
@@ -35,6 +50,10 @@ namespace UI.Components.Pages
 
                 if (deviceConnection is null)
                     return;
+
+
+                await _shortcutServices.LoadAsync();
+                _shortcuts = _shortcutServices.GetShortcuts();
 
                 _ = ReadMessagesAsync(deviceConnection, _cancellationTOkenSource.Token);
             }
@@ -56,6 +75,8 @@ namespace UI.Components.Pages
 
                     await InvokeAsync(StateHasChanged);
                 }
+
+                //await Task.Delay(50);
             }
             catch (OperationCanceledException)
             {
@@ -118,19 +139,22 @@ namespace UI.Components.Pages
 
                             if (pressed && !wasPressed)
                             {
-                                switch (buttonIdentifier)
+                                try
                                 {
-                                    case "B14":
-                                        OpenDefaultBrowser("https://www.youtube.com/");
-                                        break;
+                                    var shortcut = _shortcutServices.GetByButton(buttonIdentifier);
 
-                                    case "B25":
-                                        OpenDefaultBrowser("https://www.outlook.com/");
-                                        break;
+                                    if (shortcut is null)
+                                        continue;
 
-                                    case "B27":
-                                        OpenSteam();
-                                        break;
+
+                                    var executor = _shortcutFactory.Create(shortcut.Type);
+                                    executor.Execute(shortcut);
+
+                                    Console.WriteLine($"Atalho executado: {shortcut.Name}");
+                                }
+                                catch (Exception ex)
+                                {
+                                    Console.WriteLine($"Erro ao executar atalho: {ex.Message}");
                                 }
 
                                 Console.WriteLine($"Botão acionado: {buttonIdentifier}");
@@ -149,30 +173,32 @@ namespace UI.Components.Pages
             }
         }
 
-        private void OpenDefaultBrowser(string url)
+        private void ConfigureButton(string buttonIdentifier)
         {
-            try
+            var shortcut = _shortcutServices.GetByButton(buttonIdentifier);
+
+            shortcut ??= new DeviceShortcutModel
             {
-                // Tenta abrir o navegador padrão usando o comando "start" no Windows
-                Process.Start(new ProcessStartInfo("cmd", $"/c start {url}") { CreateNoWindow = true });
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Erro ao abrir o navegador: {ex.Message}");
-            }
+                ButtonIdentifier = buttonIdentifier,
+                Name = string.Empty,
+                Icon = "bi-grid",
+                Color = "#a578e8",
+                Type = ShortcutType.Application,
+                Value = string.Empty
+            };
+
+            _modal?.LoadShortcut(shortcut);
         }
 
-        private void OpenSteam()
+        private async Task SaveShortcutAsync(DeviceShortcutModel shortcut)
         {
-            try
-            {
-                // Tenta abrir o Steam usando o comando "start" no Windows
-                Process.Start(new ProcessStartInfo("cmd", "/c start steam://open/main") { CreateNoWindow = true });
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Erro ao abrir o Steam: {ex.Message}");
-            }
+            await _shortcutServices.SaveAsync(shortcut);
+            _shortcuts = _shortcutServices.GetShortcuts();
+
+            var shortCutsUpdated = _shortcutServices.GetShortcuts().ToList();
+            _shortcuts = shortCutsUpdated;            
+
+            await InvokeAsync(StateHasChanged);
         }
     }
 }

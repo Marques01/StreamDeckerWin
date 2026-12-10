@@ -1,0 +1,42 @@
+[
+  {
+    "ButtonIdentifier": "B25",
+    "Name": "Docker",
+    "Icon": "bi-terminal",
+    "Color": "#2496ed",
+    "Type": "Command",
+    "Value": "docker ps"
+  },
+  {
+    "ButtonIdentifier": "B26",
+    "Name": "Docker",
+    "Icon": "bi-terminal",
+    "Color": "#2496ed",
+    "Type": "Command",
+    "Value": "docker ps"
+  },
+  {
+    "ButtonIdentifier": "B14",
+    "Name": "YouTube",
+    "Icon": "bi-youtube",
+    "Color": "#ff0000",
+    "Type": "Website",
+    "Value": "https://www.youtube.com/"
+  },
+  {
+    "ButtonIdentifier": "B23",
+    "Name": "Configurar atalho",
+    "Icon": "bi-plus-lg",
+    "Color": "#a578e8",
+    "Type": "Application",
+    "Value": ""
+  },
+  {
+    "ButtonIdentifier": "B27",
+    "Name": "Steam",
+    "Icon": "bi-steam",
+    "Color": "#ffffff",
+    "Type": "Application",
+    "Value": "steam://open/main"
+  }
+]

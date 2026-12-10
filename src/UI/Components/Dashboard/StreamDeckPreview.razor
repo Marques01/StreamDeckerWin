@@ -1,71 +1,35 @@
+@using UI.Models
+
 <section class="device-area h-100">
 
     <div class="device-glow"></div>
 
     <div class="stream-device">
 
-        <!-- TFT 4 polegadas -->
         <div class="device-screen">
-
             <div class="screen-time">
                 @Now.ToString("HH:mm")
             </div>
 
             <div class="screen-date">
-                @Now.ToString("dddd, dd/MM",
-                    new System.Globalization.CultureInfo("pt-BR"))
+                @Now.ToString("dd/MM/yyyy")
             </div>
-
         </div>
 
-        <!-- Cinco botões físicos -->
         <div class="device-keys">
+            @foreach (var shortcut in Shortcuts)
+            {
+                <button type="button"
+                        class="device-key"
+                        title="@shortcut.Name"
+                        data-bs-toggle="modal"
+                        data-bs-target="#deviceKeyModal"
+                        @onclick="() => SelectButton(shortcut.ButtonIdentifier)">
 
-            <div class="device-key key-youtube"
-                 data-bs-toggle="modal"
-                 data-bs-target="#deviceKeyModal"
-                 @onclick='() => SelectButton("B14")'>
+                    <i class="bi @shortcut.Icon" style="color: @shortcut.Color;"></i>
 
-                <i class="bi bi-youtube"></i>
-
-            </div>
-
-            <div class="device-key key-steam"
-                 data-bs-toggle="modal"
-                 data-bs-target="#deviceKeyModal"
-                 @onclick='() => SelectButton("B27")'>
-
-                <i class="bi bi-steam"></i>
-
-            </div>
-
-            <div class="device-key key-visualstudio"
-                 data-bs-toggle="modal"
-                 data-bs-target="#deviceKeyModal"
-                 @onclick='() => SelectButton("KEY3")'>
-
-                <i class="bi bi-code-slash"></i>
-
-            </div>
-
-            <div class="device-key"
-                 data-bs-toggle="modal"
-                 data-bs-target="#deviceKeyModal"
-                 @onclick='() => SelectButton("KEY4")'>
-
-                <i class="bi bi-terminal"></i>
-
-            </div>
-
-            <div class="device-key"
-                 data-bs-toggle="modal"
-                 data-bs-target="#deviceKeyModal"
-                 @onclick='() => SelectButton("KEY5")'>
-
-                <i class="bi bi-volume-up-fill"></i>
-
-            </div>
-
+                </button>
+            }
         </div>
 
     </div>
@@ -79,6 +43,9 @@
 
     [Parameter]
     public EventCallback<string> OnButtonSelected { get; set; }
+
+    [Parameter]
+    public IEnumerable<DeviceShortcutModel> Shortcuts { get; set; } = Enumerable.Empty<DeviceShortcutModel>();
 
     private async Task SelectButton(string buttonIdentifier)
     {
